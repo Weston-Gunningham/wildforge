@@ -1,0 +1,1003 @@
+{
+ "models": [
+  {
+   "name": "tree_pine_1",
+   "file": "tree_pine_1.glb",
+   "tris": 3600,
+   "height": 15.8,
+   "radius": 4.458,
+   "bounds": {
+    "min": [
+     -4.103,
+     -1.582,
+     -4.314
+    ],
+    "max": [
+     3.841,
+     15.8,
+     4.127
+    ]
+   },
+   "materials": [
+    "Bark",
+    "Needles"
+   ],
+   "kind": "tree",
+   "species": "conifer",
+   "lod": 0,
+   "trunkRadius": 0.36,
+   "crownBase": 1.15,
+   "lod1": "tree_pine_1_lod1"
+  },
+  {
+   "name": "tree_pine_1_lod1",
+   "file": "tree_pine_1_lod1.glb",
+   "tris": 460,
+   "height": 15.8,
+   "radius": 4.485,
+   "bounds": {
+    "min": [
+     -3.933,
+     -2.432,
+     -4.12
+    ],
+    "max": [
+     4.004,
+     15.8,
+     4.234
+    ]
+   },
+   "materials": [
+    "Bark",
+    "Needles"
+   ],
+   "kind": "tree",
+   "species": "conifer",
+   "lod": 1,
+   "trunkRadius": 0.36,
+   "crownBase": 1.15,
+   "lodOf": "tree_pine_1"
+  },
+  {
+   "name": "tree_pine_2",
+   "file": "tree_pine_2.glb",
+   "tris": 3956,
+   "height": 19.3,
+   "radius": 4.959,
+   "bounds": {
+    "min": [
+     -4.607,
+     -0.607,
+     -4.427
+    ],
+    "max": [
+     4.013,
+     19.3,
+     4.074
+    ]
+   },
+   "materials": [
+    "Bark",
+    "Needles"
+   ],
+   "kind": "tree",
+   "species": "conifer",
+   "lod": 0,
+   "trunkRadius": 0.42,
+   "crownBase": 4.2,
+   "lod1": "tree_pine_2_lod1"
+  },
+  {
+   "name": "tree_pine_2_lod1",
+   "file": "tree_pine_2_lod1.glb",
+   "tris": 484,
+   "height": 19.3,
+   "radius": 5.119,
+   "bounds": {
+    "min": [
+     -4.902,
+     -0.605,
+     -4.506
+    ],
+    "max": [
+     4.244,
+     19.3,
+     4.399
+    ]
+   },
+   "materials": [
+    "Bark",
+    "Needles"
+   ],
+   "kind": "tree",
+   "species": "conifer",
+   "lod": 1,
+   "trunkRadius": 0.42,
+   "crownBase": 4.2,
+   "lodOf": "tree_pine_2"
+  },
+  {
+   "name": "tree_oak_1",
+   "file": "tree_oak_1.glb",
+   "tris": 2826,
+   "height": 10.894,
+   "radius": 7.051,
+   "bounds": {
+    "min": [
+     -4.381,
+     -0.6,
+     -6.983
+    ],
+    "max": [
+     5.564,
+     10.894,
+     5.171
+    ]
+   },
+   "materials": [
+    "Bark",
+    "Leaves"
+   ],
+   "kind": "tree",
+   "species": "oak",
+   "lod": 0,
+   "trunkRadius": 0.46,
+   "crownCenter": [
+    0.58,
+    6.88,
+    -0.89
+   ],
+   "lod1": "tree_oak_1_lod1"
+  },
+  {
+   "name": "tree_oak_1_lod1",
+   "file": "tree_oak_1_lod1.glb",
+   "tris": 616,
+   "height": 11.189,
+   "radius": 7.56,
+   "bounds": {
+    "min": [
+     -4.694,
+     -0.6,
+     -7.466
+    ],
+    "max": [
+     6.195,
+     11.189,
+     5.198
+    ]
+   },
+   "materials": [
+    "Bark",
+    "Leaves"
+   ],
+   "kind": "tree",
+   "species": "oak",
+   "lod": 1,
+   "trunkRadius": 0.46,
+   "crownCenter": [
+    0.58,
+    6.88,
+    -0.89
+   ],
+   "lodOf": "tree_oak_1"
+  },
+  {
+   "name": "tree_oak_2",
+   "file": "tree_oak_2.glb",
+   "tris": 3300,
+   "height": 10.719,
+   "radius": 8.153,
+   "bounds": {
+    "min": [
+     -6.123,
+     -0.6,
+     -7.716
+    ],
+    "max": [
+     6.237,
+     10.719,
+     7.974
+    ]
+   },
+   "materials": [
+    "Bark",
+    "Leaves"
+   ],
+   "kind": "tree",
+   "species": "oak",
+   "lod": 0,
+   "trunkRadius": 0.52,
+   "crownCenter": [
+    0.16,
+    6.66,
+    0.18
+   ],
+   "lod1": "tree_oak_2_lod1"
+  },
+  {
+   "name": "tree_oak_2_lod1",
+   "file": "tree_oak_2_lod1.glb",
+   "tris": 666,
+   "height": 11.288,
+   "radius": 8.549,
+   "bounds": {
+    "min": [
+     -6.265,
+     -0.6,
+     -7.718
+    ],
+    "max": [
+     6.754,
+     11.288,
+     8.451
+    ]
+   },
+   "materials": [
+    "Bark",
+    "Leaves"
+   ],
+   "kind": "tree",
+   "species": "oak",
+   "lod": 1,
+   "trunkRadius": 0.52,
+   "crownCenter": [
+    0.16,
+    6.66,
+    0.18
+   ],
+   "lodOf": "tree_oak_2"
+  },
+  {
+   "name": "tree_birch_1",
+   "file": "tree_birch_1.glb",
+   "tris": 3581,
+   "height": 14.029,
+   "radius": 4.879,
+   "bounds": {
+    "min": [
+     -4.717,
+     -0.6,
+     -3.733
+    ],
+    "max": [
+     3.214,
+     14.029,
+     3.161
+    ]
+   },
+   "materials": [
+    "Bark",
+    "Leaves"
+   ],
+   "kind": "tree",
+   "species": "birch",
+   "lod": 0,
+   "trunkRadius": 0.19,
+   "crownCenter": [
+    -0.65,
+    8.87,
+    -0.32
+   ],
+   "lod1": "tree_birch_1_lod1"
+  },
+  {
+   "name": "tree_birch_1_lod1",
+   "file": "tree_birch_1_lod1.glb",
+   "tris": 621,
+   "height": 14.03,
+   "radius": 4.872,
+   "bounds": {
+    "min": [
+     -4.233,
+     -0.6,
+     -4.095
+    ],
+    "max": [
+     3.682,
+     14.03,
+     3.181
+    ]
+   },
+   "materials": [
+    "Bark",
+    "Leaves"
+   ],
+   "kind": "tree",
+   "species": "birch",
+   "lod": 1,
+   "trunkRadius": 0.19,
+   "crownCenter": [
+    -0.65,
+    8.87,
+    -0.32
+   ],
+   "lodOf": "tree_birch_1"
+  },
+  {
+   "name": "tree_dead_1",
+   "file": "tree_dead_1.glb",
+   "tris": 1101,
+   "height": 7.968,
+   "radius": 1.986,
+   "bounds": {
+    "min": [
+     -1.92,
+     -0.6,
+     -1.54
+    ],
+    "max": [
+     1.971,
+     7.968,
+     1.46
+    ]
+   },
+   "materials": [
+    "Bark"
+   ],
+   "kind": "tree",
+   "species": "dead",
+   "lod": 0,
+   "trunkRadius": 0.3,
+   "lod1": "tree_dead_1_lod1"
+  },
+  {
+   "name": "tree_dead_1_lod1",
+   "file": "tree_dead_1_lod1.glb",
+   "tris": 274,
+   "height": 8.063,
+   "radius": 1.984,
+   "bounds": {
+    "min": [
+     -1.746,
+     -0.6,
+     -1.238
+    ],
+    "max": [
+     1.969,
+     8.063,
+     1.455
+    ]
+   },
+   "materials": [
+    "Bark"
+   ],
+   "kind": "tree",
+   "species": "dead",
+   "lod": 1,
+   "trunkRadius": 0.3,
+   "lodOf": "tree_dead_1"
+  },
+  {
+   "name": "stump",
+   "file": "stump.glb",
+   "tris": 262,
+   "height": 0.584,
+   "radius": 1.014,
+   "bounds": {
+    "min": [
+     -0.997,
+     -0.45,
+     -0.94
+    ],
+    "max": [
+     0.944,
+     0.584,
+     0.991
+    ]
+   },
+   "materials": [
+    "Bark",
+    "Wood"
+   ],
+   "kind": "prop"
+  },
+  {
+   "name": "bush_berry",
+   "file": "bush_berry.glb",
+   "tris": 756,
+   "height": 1.193,
+   "radius": 0.919,
+   "bounds": {
+    "min": [
+     -0.877,
+     -0.044,
+     -0.763
+    ],
+    "max": [
+     0.732,
+     1.193,
+     0.772
+    ]
+   },
+   "materials": [
+    "Bark",
+    "Berries",
+    "Leaves"
+   ],
+   "kind": "bush",
+   "leafTris": 336
+  },
+  {
+   "name": "bush_plain",
+   "file": "bush_plain.glb",
+   "tris": 624,
+   "height": 1.492,
+   "radius": 1.053,
+   "bounds": {
+    "min": [
+     -0.99,
+     -0.045,
+     -0.89
+    ],
+    "max": [
+     1.034,
+     1.492,
+     0.896
+    ]
+   },
+   "materials": [
+    "Bark",
+    "Leaves"
+   ],
+   "kind": "bush",
+   "leafTris": 414
+  },
+  {
+   "name": "fern",
+   "file": "fern.glb",
+   "tris": 312,
+   "height": 0.299,
+   "radius": 0.625,
+   "bounds": {
+    "min": [
+     -0.53,
+     0.02,
+     -0.596
+    ],
+    "max": [
+     0.535,
+     0.299,
+     0.591
+    ]
+   },
+   "materials": [
+    "Leaves"
+   ],
+   "kind": "plant"
+  },
+  {
+   "name": "rock_small_1",
+   "file": "rock_small_1.glb",
+   "tris": 300,
+   "height": 0.249,
+   "radius": 0.282,
+   "bounds": {
+    "min": [
+     -0.281,
+     -0.022,
+     -0.157
+    ],
+    "max": [
+     0.223,
+     0.249,
+     0.144
+    ]
+   },
+   "materials": [
+    "Stone"
+   ],
+   "kind": "rock"
+  },
+  {
+   "name": "rock_small_2",
+   "file": "rock_small_2.glb",
+   "tris": 300,
+   "height": 0.298,
+   "radius": 0.315,
+   "bounds": {
+    "min": [
+     -0.262,
+     -0.032,
+     -0.231
+    ],
+    "max": [
+     0.307,
+     0.298,
+     0.222
+    ]
+   },
+   "materials": [
+    "Stone"
+   ],
+   "kind": "rock"
+  },
+  {
+   "name": "boulder_1",
+   "file": "boulder_1.glb",
+   "tris": 940,
+   "height": 1.761,
+   "radius": 1.952,
+   "bounds": {
+    "min": [
+     -1.56,
+     -0.315,
+     -1.125
+    ],
+    "max": [
+     1.95,
+     1.761,
+     0.986
+    ]
+   },
+   "materials": [
+    "Moss",
+    "Stone"
+   ],
+   "kind": "rock"
+  },
+  {
+   "name": "boulder_2",
+   "file": "boulder_2.glb",
+   "tris": 940,
+   "height": 2.233,
+   "radius": 1.246,
+   "bounds": {
+    "min": [
+     -1.017,
+     -0.292,
+     -1.213
+    ],
+    "max": [
+     1.12,
+     2.233,
+     0.916
+    ]
+   },
+   "materials": [
+    "Moss",
+    "Stone"
+   ],
+   "kind": "rock"
+  },
+  {
+   "name": "ore_node",
+   "file": "ore_node.glb",
+   "tris": 928,
+   "height": 1.319,
+   "radius": 1.355,
+   "bounds": {
+    "min": [
+     -1.137,
+     -0.232,
+     -1.292
+    ],
+    "max": [
+     1.289,
+     1.319,
+     0.759
+    ]
+   },
+   "materials": [
+    "Ore",
+    "Stone"
+   ],
+   "kind": "ore",
+   "tintMaterial": "Ore"
+  },
+  {
+   "name": "crystal_cluster",
+   "file": "crystal_cluster.glb",
+   "tris": 750,
+   "height": 1.397,
+   "radius": 1.037,
+   "bounds": {
+    "min": [
+     -1.002,
+     -0.174,
+     -0.967
+    ],
+    "max": [
+     0.865,
+     1.397,
+     0.827
+    ]
+   },
+   "materials": [
+    "Crystal",
+    "Stone"
+   ],
+   "kind": "ore",
+   "emissive": [
+    "Crystal"
+   ],
+   "glow": "#9b7bff"
+  },
+  {
+   "name": "mushroom",
+   "file": "mushroom.glb",
+   "tris": 351,
+   "height": 0.176,
+   "radius": 0.183,
+   "bounds": {
+    "min": [
+     -0.108,
+     -0.015,
+     -0.12
+    ],
+    "max": [
+     0.171,
+     0.176,
+     0.089
+    ]
+   },
+   "materials": [
+    "Mushroom",
+    "MushroomCap"
+   ],
+   "kind": "pickup"
+  },
+  {
+   "name": "glowcap",
+   "file": "glowcap.glb",
+   "tris": 380,
+   "height": 0.204,
+   "radius": 0.129,
+   "bounds": {
+    "min": [
+     -0.114,
+     -0.006,
+     -0.105
+    ],
+    "max": [
+     0.119,
+     0.204,
+     0.114
+    ]
+   },
+   "materials": [
+    "Glow",
+    "Mushroom"
+   ],
+   "kind": "pickup",
+   "emissive": [
+    "Glow"
+   ],
+   "glow": "#57e3c0"
+  },
+  {
+   "name": "clay_mound",
+   "file": "clay_mound.glb",
+   "tris": 939,
+   "height": 0.61,
+   "radius": 1.281,
+   "bounds": {
+    "min": [
+     -1.046,
+     -0.251,
+     -0.844
+    ],
+    "max": [
+     1.064,
+     0.61,
+     1.105
+    ]
+   },
+   "materials": [
+    "Clay"
+   ],
+   "kind": "deposit"
+  },
+  {
+   "name": "sand_pile",
+   "file": "sand_pile.glb",
+   "tris": 860,
+   "height": 0.443,
+   "radius": 1.474,
+   "bounds": {
+    "min": [
+     -1.262,
+     -0.252,
+     -1.215
+    ],
+    "max": [
+     1.05,
+     0.443,
+     1.269
+    ]
+   },
+   "materials": [
+    "Sand"
+   ],
+   "kind": "deposit"
+  },
+  {
+   "name": "ruin_pillar",
+   "file": "ruin_pillar.glb",
+   "tris": 984,
+   "height": 3.374,
+   "radius": 0.697,
+   "bounds": {
+    "min": [
+     -0.512,
+     -0.037,
+     -0.516
+    ],
+    "max": [
+     0.514,
+     3.374,
+     0.51
+    ]
+   },
+   "materials": [
+    "Rune",
+    "Stone"
+   ],
+   "kind": "ruin",
+   "emissive": [
+    "Rune"
+   ],
+   "glow": "#5fd4c4"
+  },
+  {
+   "name": "ruin_arch",
+   "file": "ruin_arch.glb",
+   "tris": 988,
+   "height": 3.772,
+   "radius": 1.712,
+   "bounds": {
+    "min": [
+     -1.698,
+     -0.111,
+     -0.336
+    ],
+    "max": [
+     1.659,
+     3.772,
+     0.336
+    ]
+   },
+   "materials": [
+    "Rune",
+    "Stone"
+   ],
+   "kind": "ruin",
+   "emissive": [
+    "Rune"
+   ],
+   "glow": "#5fd4c4"
+  },
+  {
+   "name": "ruin_wall",
+   "file": "ruin_wall.glb",
+   "tris": 1000,
+   "height": 1.735,
+   "radius": 1.785,
+   "bounds": {
+    "min": [
+     -1.771,
+     -0.093,
+     -0.796
+    ],
+    "max": [
+     1.607,
+     1.735,
+     0.946
+    ]
+   },
+   "materials": [
+    "Stone"
+   ],
+   "kind": "ruin"
+  },
+  {
+   "name": "ruin_circle_stone",
+   "file": "ruin_circle_stone.glb",
+   "tris": 984,
+   "height": 2.544,
+   "radius": 0.528,
+   "bounds": {
+    "min": [
+     -0.499,
+     -0.162,
+     -0.252
+    ],
+    "max": [
+     0.513,
+     2.544,
+     0.257
+    ]
+   },
+   "materials": [
+    "Rune",
+    "Stone"
+   ],
+   "kind": "ruin",
+   "emissive": [
+    "Rune"
+   ],
+   "glow": "#5fd4c4"
+  },
+  {
+   "name": "rune_stone",
+   "file": "rune_stone.glb",
+   "tris": 344,
+   "height": 0.244,
+   "radius": 0.232,
+   "bounds": {
+    "min": [
+     -0.203,
+     -0.03,
+     -0.164
+    ],
+    "max": [
+     0.199,
+     0.244,
+     0.165
+    ]
+   },
+   "materials": [
+    "Rune",
+    "Stone"
+   ],
+   "kind": "pickup",
+   "emissive": [
+    "Rune"
+   ],
+   "glow": "#5fd4c4"
+  },
+  {
+   "name": "crop_wheat",
+   "file": "crop_wheat.glb",
+   "tris": 608,
+   "height": 1.196,
+   "radius": 0.532,
+   "bounds": {
+    "min": [
+     -0.34,
+     -0.02,
+     -0.348
+    ],
+    "max": [
+     0.494,
+     1.196,
+     0.517
+    ]
+   },
+   "materials": [
+    "Leaves"
+   ],
+   "kind": "plant",
+   "crop": "wheat"
+  },
+  {
+   "name": "crop_carrot",
+   "file": "crop_carrot.glb",
+   "tris": 232,
+   "height": 0.366,
+   "radius": 0.309,
+   "bounds": {
+    "min": [
+     -0.229,
+     -0.08,
+     -0.246
+    ],
+    "max": [
+     0.228,
+     0.366,
+     0.225
+    ]
+   },
+   "materials": [
+    "Leaves",
+    "Produce"
+   ],
+   "kind": "plant",
+   "crop": "carrot"
+  },
+  {
+   "name": "crop_potato",
+   "file": "crop_potato.glb",
+   "tris": 384,
+   "height": 0.479,
+   "radius": 0.395,
+   "bounds": {
+    "min": [
+     -0.344,
+     -0.019,
+     -0.365
+    ],
+    "max": [
+     0.361,
+     0.479,
+     0.319
+    ]
+   },
+   "materials": [
+    "Leaves",
+    "Produce"
+   ],
+   "kind": "plant",
+   "crop": "potato"
+  },
+  {
+   "name": "crop_pumpkin",
+   "file": "crop_pumpkin.glb",
+   "tris": 440,
+   "height": 0.35,
+   "radius": 0.857,
+   "bounds": {
+    "min": [
+     -0.605,
+     -0.02,
+     -0.552
+    ],
+    "max": [
+     0.755,
+     0.35,
+     0.63
+    ]
+   },
+   "materials": [
+    "Leaves",
+    "Produce",
+    "Vine"
+   ],
+   "kind": "plant",
+   "crop": "pumpkin"
+  },
+  {
+   "name": "crop_mint",
+   "file": "crop_mint.glb",
+   "tris": 76,
+   "height": 0.412,
+   "radius": 0.367,
+   "bounds": {
+    "min": [
+     -0.285,
+     -0.01,
+     -0.338
+    ],
+    "max": [
+     0.294,
+     0.412,
+     0.348
+    ]
+   },
+   "materials": [
+    "Leaves"
+   ],
+   "kind": "plant",
+   "crop": "mint"
+  },
+  {
+   "name": "crop_moonpetal",
+   "file": "crop_moonpetal.glb",
+   "tris": 408,
+   "height": 0.7,
+   "radius": 0.329,
+   "bounds": {
+    "min": [
+     -0.29,
+     0.0,
+     -0.241
+    ],
+    "max": [
+     0.29,
+     0.7,
+     0.241
+    ]
+   },
+   "materials": [
+    "Glow",
+    "Leaves"
+   ],
+   "kind": "plant",
+   "crop": "moonpetal",
+   "emissive": [
+    "Glow"
+   ],
+   "glow": "#c9b8ff"
+  }
+ ]
+}

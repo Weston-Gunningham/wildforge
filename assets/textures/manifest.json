@@ -1,0 +1,307 @@
+{
+ "textures": [
+  {
+   "name": "terrain_grass_albedo",
+   "file": "terrain_grass_albedo.jpg",
+   "colorSpace": "srgb",
+   "set": "terrain_grass",
+   "tileMeters": 2.5
+  },
+  {
+   "name": "terrain_grass_normal",
+   "file": "terrain_grass_normal.jpg",
+   "colorSpace": "linear",
+   "set": "terrain_grass",
+   "tileMeters": 2.5
+  },
+  {
+   "name": "terrain_grass_rough",
+   "file": "terrain_grass_rough.jpg",
+   "colorSpace": "linear",
+   "set": "terrain_grass",
+   "tileMeters": 2.5
+  },
+  {
+   "name": "terrain_forest_albedo",
+   "file": "terrain_forest_albedo.jpg",
+   "colorSpace": "srgb",
+   "set": "terrain_forest",
+   "tileMeters": 2.5
+  },
+  {
+   "name": "terrain_forest_normal",
+   "file": "terrain_forest_normal.jpg",
+   "colorSpace": "linear",
+   "set": "terrain_forest",
+   "tileMeters": 2.5
+  },
+  {
+   "name": "terrain_forest_rough",
+   "file": "terrain_forest_rough.jpg",
+   "colorSpace": "linear",
+   "set": "terrain_forest",
+   "tileMeters": 2.5
+  },
+  {
+   "name": "terrain_dirt_albedo",
+   "file": "terrain_dirt_albedo.jpg",
+   "colorSpace": "srgb",
+   "set": "terrain_dirt",
+   "tileMeters": 2.5
+  },
+  {
+   "name": "terrain_dirt_normal",
+   "file": "terrain_dirt_normal.jpg",
+   "colorSpace": "linear",
+   "set": "terrain_dirt",
+   "tileMeters": 2.5
+  },
+  {
+   "name": "terrain_dirt_rough",
+   "file": "terrain_dirt_rough.jpg",
+   "colorSpace": "linear",
+   "set": "terrain_dirt",
+   "tileMeters": 2.5
+  },
+  {
+   "name": "terrain_rock_albedo",
+   "file": "terrain_rock_albedo.jpg",
+   "colorSpace": "srgb",
+   "set": "terrain_rock",
+   "tileMeters": 4.0
+  },
+  {
+   "name": "terrain_rock_normal",
+   "file": "terrain_rock_normal.jpg",
+   "colorSpace": "linear",
+   "set": "terrain_rock",
+   "tileMeters": 4.0
+  },
+  {
+   "name": "terrain_rock_rough",
+   "file": "terrain_rock_rough.jpg",
+   "colorSpace": "linear",
+   "set": "terrain_rock",
+   "tileMeters": 4.0
+  },
+  {
+   "name": "terrain_sand_albedo",
+   "file": "terrain_sand_albedo.jpg",
+   "colorSpace": "srgb",
+   "set": "terrain_sand",
+   "tileMeters": 3.0
+  },
+  {
+   "name": "terrain_sand_normal",
+   "file": "terrain_sand_normal.jpg",
+   "colorSpace": "linear",
+   "set": "terrain_sand",
+   "tileMeters": 3.0
+  },
+  {
+   "name": "terrain_sand_rough",
+   "file": "terrain_sand_rough.jpg",
+   "colorSpace": "linear",
+   "set": "terrain_sand",
+   "tileMeters": 3.0
+  },
+  {
+   "name": "terrain_snow_albedo",
+   "file": "terrain_snow_albedo.jpg",
+   "colorSpace": "srgb",
+   "set": "terrain_snow",
+   "tileMeters": 4.0
+  },
+  {
+   "name": "terrain_snow_normal",
+   "file": "terrain_snow_normal.jpg",
+   "colorSpace": "linear",
+   "set": "terrain_snow",
+   "tileMeters": 4.0
+  },
+  {
+   "name": "terrain_snow_rough",
+   "file": "terrain_snow_rough.jpg",
+   "colorSpace": "linear",
+   "set": "terrain_snow",
+   "tileMeters": 4.0
+  },
+  {
+   "name": "bark_pine_albedo",
+   "file": "bark_pine_albedo.jpg",
+   "colorSpace": "srgb",
+   "set": "bark_pine",
+   "tileMeters": 1.0
+  },
+  {
+   "name": "bark_pine_normal",
+   "file": "bark_pine_normal.jpg",
+   "colorSpace": "linear",
+   "set": "bark_pine",
+   "tileMeters": 1.0
+  },
+  {
+   "name": "bark_pine_rough",
+   "file": "bark_pine_rough.jpg",
+   "colorSpace": "linear",
+   "set": "bark_pine",
+   "tileMeters": 1.0
+  },
+  {
+   "name": "bark_oak_albedo",
+   "file": "bark_oak_albedo.jpg",
+   "colorSpace": "srgb",
+   "set": "bark_oak",
+   "tileMeters": 1.0
+  },
+  {
+   "name": "bark_oak_normal",
+   "file": "bark_oak_normal.jpg",
+   "colorSpace": "linear",
+   "set": "bark_oak",
+   "tileMeters": 1.0
+  },
+  {
+   "name": "bark_oak_rough",
+   "file": "bark_oak_rough.jpg",
+   "colorSpace": "linear",
+   "set": "bark_oak",
+   "tileMeters": 1.0
+  },
+  {
+   "name": "wood_planks_albedo",
+   "file": "wood_planks_albedo.jpg",
+   "colorSpace": "srgb",
+   "set": "wood_planks",
+   "tileMeters": 1.0
+  },
+  {
+   "name": "wood_planks_normal",
+   "file": "wood_planks_normal.jpg",
+   "colorSpace": "linear",
+   "set": "wood_planks",
+   "tileMeters": 1.0
+  },
+  {
+   "name": "wood_planks_rough",
+   "file": "wood_planks_rough.jpg",
+   "colorSpace": "linear",
+   "set": "wood_planks",
+   "tileMeters": 1.0
+  },
+  {
+   "name": "wood_logs_albedo",
+   "file": "wood_logs_albedo.jpg",
+   "colorSpace": "srgb",
+   "set": "wood_logs",
+   "tileMeters": 1.2
+  },
+  {
+   "name": "wood_logs_normal",
+   "file": "wood_logs_normal.jpg",
+   "colorSpace": "linear",
+   "set": "wood_logs",
+   "tileMeters": 1.2
+  },
+  {
+   "name": "wood_logs_rough",
+   "file": "wood_logs_rough.jpg",
+   "colorSpace": "linear",
+   "set": "wood_logs",
+   "tileMeters": 1.2
+  },
+  {
+   "name": "stone_bricks_albedo",
+   "file": "stone_bricks_albedo.jpg",
+   "colorSpace": "srgb",
+   "set": "stone_bricks",
+   "tileMeters": 2.0
+  },
+  {
+   "name": "stone_bricks_normal",
+   "file": "stone_bricks_normal.jpg",
+   "colorSpace": "linear",
+   "set": "stone_bricks",
+   "tileMeters": 2.0
+  },
+  {
+   "name": "stone_bricks_rough",
+   "file": "stone_bricks_rough.jpg",
+   "colorSpace": "linear",
+   "set": "stone_bricks",
+   "tileMeters": 2.0
+  },
+  {
+   "name": "cobblestone_albedo",
+   "file": "cobblestone_albedo.jpg",
+   "colorSpace": "srgb",
+   "set": "cobblestone",
+   "tileMeters": 1.5
+  },
+  {
+   "name": "cobblestone_normal",
+   "file": "cobblestone_normal.jpg",
+   "colorSpace": "linear",
+   "set": "cobblestone",
+   "tileMeters": 1.5
+  },
+  {
+   "name": "cobblestone_rough",
+   "file": "cobblestone_rough.jpg",
+   "colorSpace": "linear",
+   "set": "cobblestone",
+   "tileMeters": 1.5
+  },
+  {
+   "name": "thatch_albedo",
+   "file": "thatch_albedo.jpg",
+   "colorSpace": "srgb",
+   "set": "thatch",
+   "tileMeters": 1.5
+  },
+  {
+   "name": "thatch_normal",
+   "file": "thatch_normal.jpg",
+   "colorSpace": "linear",
+   "set": "thatch",
+   "tileMeters": 1.5
+  },
+  {
+   "name": "thatch_rough",
+   "file": "thatch_rough.jpg",
+   "colorSpace": "linear",
+   "set": "thatch",
+   "tileMeters": 1.5
+  },
+  {
+   "name": "water_normal",
+   "file": "water_normal.jpg",
+   "colorSpace": "linear",
+   "set": "water",
+   "tileMeters": 8.0
+  }
+ ],
+ "generator": "blender/textures.py",
+ "resolution": 1024,
+ "convention": {
+  "normal": "tangent-space OpenGL (+Y up), linear",
+  "rough": "linear, single channel in RGB",
+  "albedo": "sRGB"
+ },
+ "sets": {
+  "terrain_grass": "lush mixed green grass blades over moss and humus, tonal variation",
+  "terrain_forest": "forest floor: pine needles, brown leaf litter, moss cushions, twigs",
+  "terrain_dirt": "packed earth with half-buried pebbles, fine cracks, damp patches",
+  "terrain_rock": "grey granite with chiselled facets, joints, mineral grains, lichen and moss",
+  "terrain_sand": "fine light shore sand with wind/water ripples",
+  "terrain_snow": "soft wind-packed snow, subtle sparkle-free relief",
+  "bark_pine": "pine bark: meandering deep vertical furrows (depth-shaded warm brown), grey-brown plates of overlapping scales, fresh red-orange where scales have flaked",
+  "bark_oak": "oak bark: long grey-brown ridges that split and merge, deep dark fissures, algae and lichen",
+  "wood_planks": "weathered planks: 4 boards across (u), butt joints, grain, knots, cracks, nail holes",
+  "wood_logs": "peeled log wall: 4 horizontal logs (along u) with checks, knots, bark remnants, mossy chinking",
+  "stone_bricks": "irregular fitted grey stone blocks in uneven courses, recessed mortar, moss, lichen and streaks",
+  "cobblestone": "rounded cobbles of mixed grey/brown stone set in dirt with grassy joints",
+  "thatch": "weathered straw thatch in overlapping courses with ragged butt ends and moss",
+  "water": "gentle multi-scale ripple normal map (water_normal.jpg)"
+ }
+}

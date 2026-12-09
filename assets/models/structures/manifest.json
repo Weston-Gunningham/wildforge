@@ -1,0 +1,1132 @@
+{
+ "models": [
+  {
+   "name": "struct_campfire",
+   "file": "struct_campfire.glb",
+   "tris": 2330,
+   "bounds": {
+    "min": [
+     -0.74,
+     -0.03,
+     -0.611
+    ],
+    "max": [
+     0.74,
+     0.626,
+     0.644
+    ]
+   },
+   "height": 0.626,
+   "size": [
+    1.4,
+    0.6,
+    1.4
+   ],
+   "snap": "free",
+   "materials": [
+    "Fire",
+    "Liquid",
+    "Metal",
+    "Soil",
+    "Stone",
+    "Wood"
+   ],
+   "objects": [
+    "stone",
+    "wood",
+    "fire",
+    "metal",
+    "soil",
+    "liquid"
+   ],
+   "anchors": {
+    "fire": [
+     0.0,
+     0.12,
+     0.0
+    ],
+    "smoke": [
+     0.0,
+     0.65,
+     0.0
+    ],
+    "light": [
+     0.0,
+     0.35,
+     0.0
+    ],
+    "cook": [
+     0.0,
+     0.56,
+     0.0
+    ]
+   },
+   "fireObject": "fire"
+  },
+  {
+   "name": "struct_lean_to",
+   "file": "struct_lean_to.glb",
+   "tris": 4845,
+   "bounds": {
+    "min": [
+     -1.513,
+     -0.25,
+     -1.281
+    ],
+    "max": [
+     1.513,
+     2.207,
+     1.039
+    ]
+   },
+   "height": 2.207,
+   "size": [
+    2.6,
+    1.9,
+    2.4
+   ],
+   "snap": "free",
+   "materials": [
+    "Fur",
+    "Leaves",
+    "Thatch",
+    "Wood"
+   ],
+   "objects": [
+    "wood",
+    "thatch",
+    "leaves",
+    "fur"
+   ],
+   "anchors": {
+    "sleep": [
+     -0.3,
+     0.2,
+     -0.2
+    ]
+   },
+   "shelter": {
+    "roofLow": [
+     0,
+     0.03,
+     -1.12
+    ],
+    "roofHigh": [
+     0,
+     1.975,
+     0.98
+    ]
+   },
+   "footing": 0.25
+  },
+  {
+   "name": "struct_workbench",
+   "file": "struct_workbench.glb",
+   "tris": 1884,
+   "bounds": {
+    "min": [
+     -1.008,
+     -0.208,
+     -0.472
+    ],
+    "max": [
+     1.007,
+     1.14,
+     0.66
+    ]
+   },
+   "height": 1.14,
+   "size": [
+    2.0,
+    1.0,
+    1.0
+   ],
+   "snap": "free",
+   "materials": [
+    "Metal",
+    "Wood"
+   ],
+   "objects": [
+    "wood",
+    "metal"
+   ],
+   "anchors": {
+    "work": [
+     0.0,
+     0.88,
+     0.2
+    ]
+   },
+   "footing": 0.2
+  },
+  {
+   "name": "struct_kiln",
+   "file": "struct_kiln.glb",
+   "tris": 1713,
+   "bounds": {
+    "min": [
+     -1.145,
+     -0.5,
+     -0.933
+    ],
+    "max": [
+     1.079,
+     1.98,
+     1.133
+    ]
+   },
+   "height": 1.98,
+   "size": [
+    1.8,
+    2.0,
+    1.8
+   ],
+   "snap": "free",
+   "materials": [
+    "Brick",
+    "Clay",
+    "Fire",
+    "Metal",
+    "Stone",
+    "Wood"
+   ],
+   "objects": [
+    "clay",
+    "stone",
+    "brick",
+    "fire",
+    "wood",
+    "metal"
+   ],
+   "anchors": {
+    "fire": [
+     0.0,
+     0.36,
+     0.9
+    ],
+    "smoke": [
+     0.0,
+     2.02,
+     0.0
+    ],
+    "light": [
+     0.0,
+     0.5,
+     1.08
+    ]
+   },
+   "fireObject": "fire",
+   "footing": 0.5
+  },
+  {
+   "name": "struct_forge",
+   "file": "struct_forge.glb",
+   "tris": 1912,
+   "bounds": {
+    "min": [
+     -1.646,
+     -0.5,
+     -1.0
+    ],
+    "max": [
+     1.481,
+     2.43,
+     0.752
+    ]
+   },
+   "height": 2.43,
+   "size": [
+    2.6,
+    2.4,
+    2.2
+   ],
+   "snap": "free",
+   "materials": [
+    "Brick",
+    "Fire",
+    "Leather",
+    "Liquid",
+    "Metal",
+    "Stone",
+    "Wood"
+   ],
+   "objects": [
+    "brick",
+    "stone",
+    "wood",
+    "metal",
+    "leather",
+    "fire",
+    "liquid"
+   ],
+   "anchors": {
+    "fire": [
+     -0.25,
+     1.0,
+     -0.45
+    ],
+    "smoke": [
+     -0.25,
+     2.48,
+     -0.78
+    ],
+    "light": [
+     -0.25,
+     1.15,
+     -0.25
+    ],
+    "anvil": [
+     0.82,
+     0.75,
+     0.45
+    ]
+   },
+   "fireObject": "fire",
+   "footing": 0.5
+  },
+  {
+   "name": "struct_tech_center",
+   "file": "struct_tech_center.glb",
+   "tris": 5968,
+   "bounds": {
+    "min": [
+     -2.148,
+     -0.697,
+     -1.581
+    ],
+    "max": [
+     2.148,
+     3.427,
+     1.652
+    ]
+   },
+   "height": 3.427,
+   "size": [
+    4.0,
+    3.2,
+    3.0
+   ],
+   "snap": "free",
+   "materials": [
+    "Brass",
+    "Clay",
+    "Cloth",
+    "Fire",
+    "Glass",
+    "Glow",
+    "Leather",
+    "Liquid",
+    "Metal",
+    "Slate",
+    "Soil",
+    "Wood"
+   ],
+   "objects": [
+    "wood",
+    "metal",
+    "brass",
+    "glass",
+    "liquid",
+    "cloth",
+    "slate",
+    "clay",
+    "leather",
+    "soil",
+    "lens_lamp",
+    "glow",
+    "fire"
+   ],
+   "anchors": {
+    "light": [
+     0.95,
+     1.39,
+     -0.38
+    ],
+    "work": [
+     0.0,
+     0.94,
+     0.35
+    ]
+   },
+   "footing": 0.7,
+   "glowObject": "glow"
+  },
+  {
+   "name": "struct_magic_center",
+   "file": "struct_magic_center.glb",
+   "tris": 3296,
+   "bounds": {
+    "min": [
+     -2.2,
+     -0.7,
+     -2.2
+    ],
+    "max": [
+     2.48,
+     3.867,
+     2.466
+    ]
+   },
+   "height": 3.867,
+   "size": [
+    4.5,
+    4.2,
+    4.5
+   ],
+   "snap": "free",
+   "materials": [
+    "Crystal",
+    "Leaves",
+    "Rune",
+    "Stone"
+   ],
+   "objects": [
+    "stone",
+    "rune",
+    "crystal",
+    "crystal_shards",
+    "crystal_cluster",
+    "leaves"
+   ],
+   "anchors": {
+    "crystal": [
+     0.0,
+     2.6,
+     0.0
+    ],
+    "light": [
+     0.0,
+     2.6,
+     0.0
+    ],
+    "altar": [
+     0.0,
+     1.17,
+     0.0
+    ]
+   },
+   "crystal": {
+    "object": "crystal",
+    "pivot": [
+     0.0,
+     2.6,
+     0.0
+    ],
+    "shards": "crystal_shards"
+   },
+   "footing": 0.7
+  },
+  {
+   "name": "struct_chest",
+   "file": "struct_chest.glb",
+   "tris": 1128,
+   "bounds": {
+    "min": [
+     -0.576,
+     0.0,
+     -0.32
+    ],
+    "max": [
+     0.576,
+     0.662,
+     0.338
+    ]
+   },
+   "height": 0.662,
+   "size": [
+    1.2,
+    0.8,
+    0.7
+   ],
+   "snap": "free",
+   "materials": [
+    "Metal",
+    "Wood"
+   ],
+   "objects": [
+    "wood",
+    "metal",
+    "lid"
+   ],
+   "lid": {
+    "object": "lid",
+    "pivot": [
+     0.0,
+     0.5,
+     -0.3
+    ],
+    "axis": [
+     1,
+     0,
+     0
+    ],
+    "openAngle": -1.75
+   }
+  },
+  {
+   "name": "struct_bed",
+   "file": "struct_bed.glb",
+   "tris": 1004,
+   "bounds": {
+    "min": [
+     -0.63,
+     -0.02,
+     -1.098
+    ],
+    "max": [
+     0.618,
+     0.7,
+     1.098
+    ]
+   },
+   "height": 0.7,
+   "size": [
+    1.2,
+    0.6,
+    2.2
+   ],
+   "snap": "free",
+   "materials": [
+    "Cloth",
+    "Fur",
+    "Thatch",
+    "Wood"
+   ],
+   "objects": [
+    "wood",
+    "thatch",
+    "fur",
+    "cloth"
+   ],
+   "anchors": {
+    "sleep": [
+     0.0,
+     0.5,
+     0.0
+    ]
+   }
+  },
+  {
+   "name": "struct_planter_box",
+   "file": "struct_planter_box.glb",
+   "tris": 480,
+   "bounds": {
+    "min": [
+     -1.02,
+     -0.01,
+     -0.512
+    ],
+    "max": [
+     1.02,
+     0.533,
+     0.51
+    ]
+   },
+   "height": 0.533,
+   "size": [
+    2.0,
+    0.5,
+    1.0
+   ],
+   "snap": "free",
+   "materials": [
+    "Metal",
+    "Soil",
+    "Wood"
+   ],
+   "objects": [
+    "wood",
+    "soil",
+    "metal"
+   ],
+   "anchors": {
+    "plot0": [
+     -0.5,
+     0.43,
+     0.0
+    ],
+    "plot1": [
+     0.5,
+     0.43,
+     0.0
+    ]
+   }
+  },
+  {
+   "name": "struct_sprinkler",
+   "file": "struct_sprinkler.glb",
+   "tris": 1818,
+   "bounds": {
+    "min": [
+     -0.3,
+     0.0,
+     -0.3
+    ],
+    "max": [
+     0.338,
+     1.04,
+     0.3
+    ]
+   },
+   "height": 1.04,
+   "size": [
+    0.6,
+    1.1,
+    0.6
+   ],
+   "snap": "free",
+   "materials": [
+    "Brass",
+    "Clay",
+    "Leaves",
+    "Metal",
+    "Soil",
+    "Wood"
+   ],
+   "objects": [
+    "wood",
+    "brass",
+    "metal",
+    "head",
+    "clay",
+    "soil",
+    "leaves"
+   ],
+   "anchors": {
+    "spray": [
+     0.0,
+     1.0,
+     0.0
+    ]
+   },
+   "spin": {
+    "object": "head",
+    "pivot": [
+     0.0,
+     0.97,
+     0.0
+    ],
+    "axis": [
+     0,
+     1,
+     0
+    ]
+   }
+  },
+  {
+   "name": "struct_lamp_post",
+   "file": "struct_lamp_post.glb",
+   "tris": 559,
+   "bounds": {
+    "min": [
+     -0.217,
+     -0.02,
+     -0.247
+    ],
+    "max": [
+     0.22,
+     2.825,
+     0.212
+    ]
+   },
+   "height": 2.825,
+   "size": [
+    0.4,
+    2.8,
+    0.4
+   ],
+   "snap": "free",
+   "materials": [
+    "Fire",
+    "Glass",
+    "Metal",
+    "Stone"
+   ],
+   "objects": [
+    "stone",
+    "metal",
+    "glass",
+    "fire"
+   ],
+   "anchors": {
+    "light": [
+     0.0,
+     2.45,
+     0.0
+    ]
+   },
+   "fireObject": "fire"
+  },
+  {
+   "name": "struct_wood_foundation",
+   "file": "struct_wood_foundation.glb",
+   "tris": 1716,
+   "bounds": {
+    "min": [
+     -1.501,
+     -2.0,
+     -1.5
+    ],
+    "max": [
+     1.501,
+     -0.0,
+     1.501
+    ]
+   },
+   "height": -0.0,
+   "size": [
+    3.0,
+    0.6,
+    3.0
+   ],
+   "snap": "foundation",
+   "materials": [
+    "Stone",
+    "Wood"
+   ],
+   "objects": [
+    "wood",
+    "stone"
+   ]
+  },
+  {
+   "name": "struct_wood_floor",
+   "file": "struct_wood_floor.glb",
+   "tris": 192,
+   "bounds": {
+    "min": [
+     -1.5,
+     -0.15,
+     -1.5
+    ],
+    "max": [
+     1.5,
+     -0.0,
+     1.5
+    ]
+   },
+   "height": -0.0,
+   "size": [
+    3.0,
+    0.15,
+    3.0
+   ],
+   "snap": "floor",
+   "materials": [
+    "Wood"
+   ],
+   "objects": [
+    "wood"
+   ]
+  },
+  {
+   "name": "struct_wood_wall",
+   "file": "struct_wood_wall.glb",
+   "tris": 576,
+   "bounds": {
+    "min": [
+     -1.67,
+     0.0,
+     -0.175
+    ],
+    "max": [
+     1.68,
+     3.0,
+     0.179
+    ]
+   },
+   "height": 3.0,
+   "size": [
+    3.0,
+    3.0,
+    0.22
+   ],
+   "snap": "wall",
+   "materials": [
+    "Wood"
+   ],
+   "objects": [
+    "wood"
+   ],
+   "thickness": 0.22,
+   "opening": null,
+   "cornerPostRadius": 0.18
+  },
+  {
+   "name": "struct_wood_doorway",
+   "file": "struct_wood_doorway.glb",
+   "tris": 754,
+   "bounds": {
+    "min": [
+     -1.67,
+     0.0,
+     -0.175
+    ],
+    "max": [
+     1.68,
+     3.0,
+     0.179
+    ]
+   },
+   "height": 3.0,
+   "size": [
+    3.0,
+    3.0,
+    0.22
+   ],
+   "snap": "wall",
+   "materials": [
+    "Wood"
+   ],
+   "objects": [
+    "wood"
+   ],
+   "thickness": 0.22,
+   "opening": {
+    "x": [
+     -0.6,
+     0.6
+    ],
+    "y": [
+     0.0,
+     2.2
+    ]
+   },
+   "cornerPostRadius": 0.18
+  },
+  {
+   "name": "struct_wood_window",
+   "file": "struct_wood_window.glb",
+   "tris": 902,
+   "bounds": {
+    "min": [
+     -1.67,
+     0.0,
+     -0.175
+    ],
+    "max": [
+     1.68,
+     3.0,
+     0.21
+    ]
+   },
+   "height": 3.0,
+   "size": [
+    3.0,
+    3.0,
+    0.22
+   ],
+   "snap": "wall",
+   "materials": [
+    "Wood"
+   ],
+   "objects": [
+    "wood"
+   ],
+   "thickness": 0.22,
+   "opening": {
+    "x": [
+     -0.5,
+     0.5
+    ],
+    "y": [
+     1.1,
+     2.1
+    ]
+   },
+   "cornerPostRadius": 0.18
+  },
+  {
+   "name": "struct_wood_door",
+   "file": "struct_wood_door.glb",
+   "tris": 646,
+   "bounds": {
+    "min": [
+     -0.022,
+     0.01,
+     -0.09
+    ],
+    "max": [
+     1.188,
+     2.19,
+     0.073
+    ]
+   },
+   "height": 2.2,
+   "size": [
+    1.2,
+    2.2,
+    0.1
+   ],
+   "snap": "door",
+   "materials": [
+    "Metal",
+    "Wood"
+   ],
+   "objects": [
+    "wood",
+    "metal"
+   ],
+   "hinge": "origin (x = 0), opens about +y",
+   "width": 1.2
+  },
+  {
+   "name": "struct_wood_roof",
+   "file": "struct_wood_roof.glb",
+   "tris": 1506,
+   "bounds": {
+    "min": [
+     -1.5,
+     -0.19,
+     -1.5
+    ],
+    "max": [
+     1.5,
+     1.741,
+     1.868
+    ]
+   },
+   "height": 1.741,
+   "size": [
+    3.0,
+    1.5,
+    3.0
+   ],
+   "snap": "roof",
+   "materials": [
+    "Wood"
+   ],
+   "objects": [
+    "wood"
+   ],
+   "slope": 0.5,
+   "overhang": 0.3,
+   "ridge": "z = -1.5, y = 1.5 (plumb cut)"
+  },
+  {
+   "name": "struct_wood_stairs",
+   "file": "struct_wood_stairs.glb",
+   "tris": 348,
+   "bounds": {
+    "min": [
+     -0.75,
+     0.0,
+     -1.5
+    ],
+    "max": [
+     0.75,
+     3.0,
+     1.5
+    ]
+   },
+   "height": 3.0,
+   "size": [
+    1.5,
+    3.0,
+    3.0
+   ],
+   "snap": "stairs",
+   "materials": [
+    "Wood"
+   ],
+   "objects": [
+    "wood"
+   ],
+   "rise": 3.0,
+   "run": 3.0,
+   "steps": 12
+  },
+  {
+   "name": "struct_wood_fence",
+   "file": "struct_wood_fence.glb",
+   "tris": 1395,
+   "bounds": {
+    "min": [
+     -1.57,
+     0.0,
+     -0.064
+    ],
+    "max": [
+     1.57,
+     1.2,
+     0.106
+    ]
+   },
+   "height": 1.2,
+   "size": [
+    3.0,
+    1.2,
+    0.15
+   ],
+   "snap": "free",
+   "materials": [
+    "Wood"
+   ],
+   "objects": [
+    "wood"
+   ],
+   "postPhase": "7-gon end posts, mismatched phases (no z-fight when chained)"
+  },
+  {
+   "name": "struct_stone_foundation",
+   "file": "struct_stone_foundation.glb",
+   "tris": 1384,
+   "bounds": {
+    "min": [
+     -1.5,
+     -2.0,
+     -1.5
+    ],
+    "max": [
+     1.5,
+     0.0,
+     1.5
+    ]
+   },
+   "height": 0.0,
+   "size": [
+    3.0,
+    0.6,
+    3.0
+   ],
+   "snap": "foundation",
+   "materials": [
+    "Cobble",
+    "Masonry",
+    "Stone"
+   ],
+   "objects": [
+    "stone",
+    "masonry",
+    "cobble"
+   ]
+  },
+  {
+   "name": "struct_stone_wall",
+   "file": "struct_stone_wall.glb",
+   "tris": 964,
+   "bounds": {
+    "min": [
+     -1.802,
+     0.0,
+     -0.302
+    ],
+    "max": [
+     1.805,
+     2.999,
+     0.303
+    ]
+   },
+   "height": 2.999,
+   "size": [
+    3.0,
+    3.0,
+    0.35
+   ],
+   "snap": "wall",
+   "materials": [
+    "Masonry",
+    "Stone"
+   ],
+   "objects": [
+    "masonry",
+    "stone"
+   ],
+   "thickness": 0.35,
+   "opening": null,
+   "cornerPostRadius": 0.295
+  },
+  {
+   "name": "struct_stone_doorway",
+   "file": "struct_stone_doorway.glb",
+   "tris": 1136,
+   "bounds": {
+    "min": [
+     -1.802,
+     0.0,
+     -0.302
+    ],
+    "max": [
+     1.805,
+     3.0,
+     0.303
+    ]
+   },
+   "height": 3.0,
+   "size": [
+    3.0,
+    3.0,
+    0.35
+   ],
+   "snap": "wall",
+   "materials": [
+    "Masonry",
+    "Stone",
+    "Wood"
+   ],
+   "objects": [
+    "masonry",
+    "stone",
+    "wood"
+   ],
+   "thickness": 0.35,
+   "opening": {
+    "x": [
+     -0.6,
+     0.6
+    ],
+    "y": [
+     0.0,
+     2.2
+    ]
+   },
+   "cornerPostRadius": 0.295
+  },
+  {
+   "name": "struct_stone_window",
+   "file": "struct_stone_window.glb",
+   "tris": 1084,
+   "bounds": {
+    "min": [
+     -1.802,
+     0.0,
+     -0.302
+    ],
+    "max": [
+     1.805,
+     2.996,
+     0.303
+    ]
+   },
+   "height": 2.996,
+   "size": [
+    3.0,
+    3.0,
+    0.35
+   ],
+   "snap": "wall",
+   "materials": [
+    "Masonry",
+    "Stone",
+    "Wood"
+   ],
+   "objects": [
+    "masonry",
+    "stone",
+    "wood"
+   ],
+   "thickness": 0.35,
+   "opening": {
+    "x": [
+     -0.5,
+     0.5
+    ],
+    "y": [
+     1.1,
+     2.1
+    ]
+   },
+   "cornerPostRadius": 0.295
+  }
+ ]
+}
